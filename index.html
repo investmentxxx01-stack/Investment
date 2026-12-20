@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Investment Portfolio Profile</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #0f172a;
+            color: #f8fafc;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container {
+            background-color: #1e293b;
+            width: 100%;
+            max-width: 900px;
+            border-radius: 16px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            border: 1px solid #334155;
+        }
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #334155;
+            padding-bottom: 20px;
+            margin-bottom: 25px;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .header h1 {
+            font-size: 24px;
+            font-weight: 600;
+            color: #38bdf8;
+        }
+        .status-badge {
+            background-color: #064e3b;
+            color: #34d399;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        .card {
+            background-color: #0f172a;
+            padding: 20px;
+            border-radius: 12px;
+            border: 1px solid #334155;
+        }
+        .card-title {
+            font-size: 13px;
+            color: #94a3b8;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+        .card-value {
+            font-size: 28px;
+            font-weight: 700;
+            color: #f8fafc;
+        }
+        .card-value.profit {
+            color: #10b981;
+        }
+        .card-sub {
+            font-size: 12px;
+            color: #64748b;
+            margin-top: 6px;
+        }
+        .table-section h2 {
+            font-size: 18px;
+            margin-bottom: 15px;
+            color: #e2e8f0;
+        }
+        .table-wrapper {
+            overflow-x: auto;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+            font-size: 14px;
+        }
+        th, td {
+            padding: 14px 16px;
+            border-bottom: 1px solid #334155;
+        }
+        th {
+            background-color: #0f172a;
+            color: #94a3b8;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 12px;
+        }
+        tr:last-child td {
+            border-bottom: none;
+        }
+        .type-deposit {
+            color: #38bdf8;
+            font-weight: 600;
+        }
+        .type-profit {
+            color: #10b981;
+            font-weight: 600;
+        }
+        .footer {
+            margin-top: 25px;
+            text-align: center;
+            font-size: 12px;
+            color: #64748b;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            <div>
+                <h1>Investment Profile</h1>
+                <p style="font-size: 13px; color: #94a3b8; margin-top: 4px;">Account ID: #INV-84920</p>
+            </div>
+            <span class="status-badge">● Active</span>
+        </div>
+
+        <div class="cards">
+            <div class="card">
+                <div class="card-title">Total Balance</div>
+                <div class="card-value" id="totalBalance">$3,500.00</div>
+                <div class="card-sub">Deposit + Profit</div>
+            </div>
+            <div class="card">
+                <div class="card-title">Initial Deposit</div>
+                <div class="card-value" id="depositAmount">$500.00</div>
+                <div class="card-sub">Capital Invested</div>
+            </div>
+            <div class="card">
+                <div class="card-title">Total Profit</div>
+                <div class="card-value profit" id="profitAmount">+$3,000.00</div>
+                <div class="card-sub" style="color: #10b981;">+600.00% ROI</div>
+            </div>
+        </div>
+
+        <div class="table-section">
+            <h2>Recent Activity</h2>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Description</th>
+                            <th>Type</th>
+                            <th>Amount</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Dec 20, 2026</td>
+                            <td>Return on Investment</td>
+                            <td class="type-profit">Profit</td>
+                            <td class="type-profit">+$3,000.00</td>
+                            <td>Completed</td>
+                        </tr>
+                        <tr>
+                            <td>Dec 15, 2026</td>
+                            <td>Initial Account Funding</td>
+                            <td class="type-deposit">Deposit</td>
+                            <td class="type-deposit">$500.00</td>
+                            <td>Completed</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="footer">
+            &copy; 2026 Investment Portfolio Dashboard.
+        </div>
+    </div>
+
+</body>
+</html>
